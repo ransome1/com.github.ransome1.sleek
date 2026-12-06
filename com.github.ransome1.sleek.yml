@@ -37,8 +37,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/ransome1/sleek.git
-        tag: v2.2.0
-        commit: cba33fd875ea54d23eef87f40bd2dbc335ca6ce1
+        tag: v2.3.0
+        commit: c95277ddfe8ab9b07a3c75821c607e55164c2ff3
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
