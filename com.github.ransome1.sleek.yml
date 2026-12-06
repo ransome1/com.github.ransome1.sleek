@@ -38,7 +38,7 @@ modules:
       - type: git
         url: https://github.com/ransome1/sleek.git
         tag: v2.2.0
-        commit: 4576b50081349cdcd6b11694c8fe870a7032c02c
+        commit: cba33fd875ea54d23eef87f40bd2dbc335ca6ce1
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
@@ -51,8 +51,8 @@ modules:
 
       - type: file
         dest-filename: com.github.ransome1.sleek.deb
-        url: https://github.com/ransome1/sleek/releases/download/v2.2.0/sleek-2.2.0-linux-arm64.deb
-        sha256: 766dcaeb4acc3f6df135962fb0b7af953621fd9a262be0bbf72ce42f3e6af910
+        url: https://github.com/ransome1/sleek/releases/download/v2.3.0/sleek-2.3.0-linux-arm64.deb
+        sha256: 145ca9dd7438d835ba887801d16de21cc5e65a81bcb8ed45b42ef5decc1a7c56
         only-arches: [aarch64]
         x-checker-data:
           type: json
@@ -62,8 +62,8 @@ modules:
 
       - type: file
         dest-filename: com.github.ransome1.sleek.deb
-        url: https://github.com/ransome1/sleek/releases/download/v2.2.0/sleek-2.2.0-linux-amd64.deb
-        sha256: c8fc0efc92b98a12e4ef77939a1d2a23d4a2da866e7db8add55472bb2948062e
+        url: https://github.com/ransome1/sleek/releases/download/v2.3.0/sleek-2.3.0-linux-amd64.deb
+        sha256: 351a743e91df9389cc841ad21374a46903586ab3882d939f96b07a67d073a125
         only-arches: [x86_64]
         x-checker-data:
           type: json
